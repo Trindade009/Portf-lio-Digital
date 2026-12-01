@@ -1,0 +1,96 @@
+{
+  "perfil": {
+    "nome": "Nicollas Gabriel da Silva Trindade",
+    "apresentacao": "Eu escolhi este curso técnico pois a recompensa após finalizar é muito gratificante profissionalmente falando, ter um certificado de um curso técnico no ensino médio é muito vantajoso pra quem quer arrumar um bom emprego após a conclusão da escola, e no geral não me considero um aluno perfeito ou exemplar sempre fui muito mediano nas coisas que fazia mas sempre me esforcei para passar de ano com a menor dificuldade, e esse ano foi um ano difisíilimo de modo geral e espero que ocorra tudo bem."
+  },
+  "disciplinas": {
+    "matematica": [
+      {
+        "id": "mx3ull57rtb2",
+        "criadoEm": "2026-11-30T22:37:01.387Z",
+        "tipo": "Atividade",
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "id": "mx3um0kjrc9l",
+        "criadoEm": "2026-11-30T22:37:21.379Z",
+        "tipo": "Aprendizado",
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "id": "mx3umk9tidmu",
+        "criadoEm": "2026-11-30T22:37:46.913Z",
+        "tipo": "Experiência prática",
+        "titulo": "",
+        "texto": ""
+      }
+    ],
+    "humanas": [],
+    "natureza": [
+      {
+        "id": "mx3x0zjwiv98",
+        "criadoEm": "2026-11-30T23:44:59.132Z",
+        "tipo": "Atividade",
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "id": "mx3x12v7qh7y",
+        "criadoEm": "2026-11-30T23:45:03.427Z",
+        "tipo": "Trabalho",
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "id": "mx3x1690sh01",
+        "criadoEm": "2026-11-30T23:45:07.812Z",
+        "tipo": "Aprendizado",
+        "titulo": "",
+        "texto": ""
+      }
+    ],
+    "linguagens": [],
+    "linguagem": [],
+    "testeBack": [],
+    "intAPI": [],
+    "projetoFront": [],
+    "projetoBack": [],
+    "desAPI": [],
+    "banco": [],
+    "codFront": [],
+    "codBack": [],
+    "testeFront": []
+  },
+  "midias": [],
+  "codigos": [
+    {
+      "id": "mx3x1lc756cv",
+      "criadoEm": "2026-11-30T23:45:27.367Z",
+      "titulo": "",
+      "linguagem": "",
+      "descricao": "",
+      "texto": ""
+    }
+  ],
+  "relatorios": [],
+  "aprendizagens": [
+    {
+      "id": "mx3y0vmaz454",
+      "criadoEm": "2026-12-01T00:12:53.650Z",
+      "titulo": "",
+      "texto": ""
+    }
+  ],
+  "competencias": [
+    {
+      "id": "mx3w4kakqivz",
+      "criadoEm": "2026-11-30T23:19:46.364Z",
+      "titulo": "",
+      "categoria": "",
+      "texto": ""
+    }
+  ],
+  "autoavaliacao": []
+}
